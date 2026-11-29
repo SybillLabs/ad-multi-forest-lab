@@ -5,7 +5,7 @@
 ## `> quickstart`
 Mettre en place une infrastructure de domaine exploitable par une PME : annuaire structuré, délégation, stratégies, administration distante, gestion sécurisée des comptes locaux et services réseau.
 
-## `> company_organizational_chart`
+## `> org_chart`
 
 ```mermaid
 flowchart TD
@@ -68,22 +68,59 @@ flowchart TD
     class OB,CAM,RV technique
 ```
 
+> [!NOTE]
+> NOVALYS est une entreprise fictive. Ses salariés, présentés dans cet organigramme, sont fictifs et leurs noms ont été générés par IA. Toute ressemblance avec des personnes ou des entreprises réelles serait fortuite.
+
 ## `> naming_convention`
+
+La gestion des droits suit le modèle AGDLP : les comptes (**A**ccounts) sont placés dans des groupes globaux (**G**lobal), eux-mêmes membres de groupes de domaine local (**D**omain **L**ocal), auxquels sont attribuées les permissions (**P**ermissions) sur les ressources. Aucun droit n'est donné directement à un utilisateur.
+
+Exemple : `sophie.lambert` → `GG_COMMERCIAL` → `GDL_COMMERCIAL_M` → permission Modification sur le dossier COMMERCIAL.
 
 ### Account
 
+- Utilisateurs : `prenom.nom`, en minuscules et sans accents (`sophie.lambert`).
+- Comptes d'administration : préfixe `adm-` (`adm-domaine`, `adm-n2`).
+- Comptes externes : préfixe `ext-` (`ext-prestataire`).
+
 ### Global
+
+Les groupes globaux regroupent les comptes selon leur rôle dans l'entreprise.
+
+- Service : `GG_<SERVICE>` (`GG_COMMERCIAL`).
+- Responsables de service : `GG_<SERVICE>_RESP` (`GG_COMMERCIAL_RESP`).
 
 ### Domain Local
 
+Les groupes de domaine local représentent un niveau d'accès à une ressource : `GDL_<RESSOURCE>_<NIVEAU>` (`GDL_COMMERCIAL_M`).
+
 ### Permission
 
+Le suffixe du groupe de domaine local détermine la permission NTFS appliquée au dossier.
 
+| Suffixe | Niveau       | Permission NTFS            |
+| ------- | ------------ | -------------------------- |
+| `R`     | Lecture      | Lecture et exécution       |
+| `M`     | Modification | Modification               |
+| `FC`    | Contrôle     | Contrôle total             |
 
+> [!NOTE]
+> Cette section est détaillée dans le guide dédié aux permissions NTFS.
 
-## `> guides`
-- [Annuaire et services de base](/docs/01-novalys-securite/guides/annuaire-services-base.md)
-- [Sécurité Active Directory](/docs/01-novalys-securite/guides/securite-ad.md)
-- [Stratégies de groupe](/docs/01-novalys-securite/guides/strategies-groupe.md)
-- [Gestion des administrateurs locaux](/docs/01-novalys-securite/guides/administrateurs-locaux.md)
-- [Accès temporaire d'un intervenant externe](/docs/01-novalys-securite/guides/acces-temporaire.md)
+## `> tech_docs`
+- **[Annuaire et services de base](/docs/01-novalys-securite/tech_docs/annuaire-services-base.md)**
+    - Mise en place du domaine `novalys.local`, de l'arborescence d'OU, des comptes, des groupes, du DNS et du DHCP.
+- **[Sécurité Active Directory](/docs/01-novalys-securite/tech_docs/securite-ad.md)**
+    - Politiques de mot de passe différenciées, délégation au support, magasin central de modèles d'administration et corbeille AD.
+- **[Stratégies de groupe](/docs/01-novalys-securite/tech_docs/strategies-groupe.md)**
+    - GPO appliquées aux utilisateurs et aux postes : verrouillage, restrictions, lecteur réseau, Firefox, bannière et administration distante.
+- **[Gestion des administrateurs locaux](/docs/01-novalys-securite/tech_docs/administrateurs-locaux.md)**
+    - Gestion centralisée et rotation des mots de passe administrateur local avec Windows LAPS.
+- **[Accès temporaire d'un intervenant externe](/docs/01-novalys-securite/tech_docs/acces-temporaire.md)**
+    - Accès LAPS de 30 minutes pour un prestataire externe, retiré automatiquement à expiration.
+
+---
+
+<p align="center">
+  <a href="/README.md"><img alt="Retour à l'index" src="https://img.shields.io/badge/↩_Retour-Index_du_projet-607078"></a>
+</p>

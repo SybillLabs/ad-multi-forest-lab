@@ -4,5 +4,9 @@
 
 > [!NOTE]
 > 🚧 Étape en cours de rédaction 🚧
->
-> [Retour à la page principale](../../README.md)
+
+---
+
+<p align="center">
+  <a href="/README.md"><img alt="Retour à l'index" src="https://img.shields.io/badge/↩_Retour-Index_du_projet-607078"></a>
+</p>
