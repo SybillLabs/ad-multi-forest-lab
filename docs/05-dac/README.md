@@ -1,4 +1,6 @@
-# Intégrer les deux entreprises
+<h1 align="center">
+    🔄 Changement d'approche
+</h1>
 
 > [!NOTE]
 > 🚧 Étape en cours de rédaction 🚧

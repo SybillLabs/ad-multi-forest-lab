@@ -49,24 +49,27 @@ Deux réseaux interconnectés par le routeur : Lille `172.20.10.0/24` (novalys.l
 
 ## `> index`
 
-1. [Construire et sécuriser Novalys](docs/01-novalys-securite/README.md)
+1. 🛠️ [Construire et sécuriser Novalys](docs/01-novalys-securite/README.md)
     - [ ] Annuaire et services de base
     - [ ] Sécurité Active Directory
     - [ ] Stratégies de groupe
     - [ ] Gestion des administrateurs locaux
     - [ ] Accès temporaire d'un intervenant externe
-2. [Services de fichiers Novalys](docs/02-services-fichiers/README.md)
+2. 📂 [Services de fichiers Novalys](docs/02-services-fichiers/README.md)
     - [ ] Groupes et permissions NTFS
     - [ ] Partage, espace de noms et réplication
     - [ ] FSRM : quotas, filtrage, classification et archivage
     - [ ] Administration centralisée : WAC et IPAM
-3. [Intégrer les deux entreprises](docs/03-integration/README.md)
+3. 🛠️ [Déploiment Altaris](/docs/03-altaris-deployment)
+    - [ ] Annuaire et services de base
+    - [ ] Stratégies de groupe
+4. 🧬 [Intégrer les deux entreprises](docs/04-integration/README.md)
     - [ ] Relation d'approbation
     - [ ] Résolution DNS
     - [ ] GPO de restriction
     - [ ] Accès au dossier Commercial
     - [ ] Restriction d'accès
-4. [Changement d'approche](docs/04-dac/README.md)
+4. 🔄 [Changement d'approche](docs/05-dac/README.md)
     - [ ] Dynamic Access Control
     - [ ] Configuration
 

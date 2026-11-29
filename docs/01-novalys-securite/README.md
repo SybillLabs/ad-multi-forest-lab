@@ -1,4 +1,7 @@
-# Construire et sécuriser Novalys
+<h1 align="center">
+    🛠️ Construire et sécuriser Novalys
+</h1>
+
 
 > [!NOTE]
 > 🚧 Étape en cours de rédaction 🚧
