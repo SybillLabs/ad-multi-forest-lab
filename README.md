@@ -86,7 +86,7 @@ Deux réseaux interconnectés par le routeur : Lille `172.20.10.0/24` (novalys.l
     - [ ] Configuration
 
 ## `> final_model`
-![maquette_VM](/Ressources/images/maquette_VM.jpg)
+![maquette_VM](/ressources/images/maquette_VM.jpg)
 
 ---
 
