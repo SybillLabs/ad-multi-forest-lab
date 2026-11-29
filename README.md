@@ -60,7 +60,7 @@ Deux réseaux interconnectés par le routeur : Lille `172.20.10.0/24` (novalys.l
     - [ ] Partage, espace de noms et réplication
     - [ ] FSRM : quotas, filtrage, classification et archivage
     - [ ] Administration centralisée : WAC et IPAM
-3. 🛠️ [Déploiment Altaris](/docs/03-altaris-deployment)
+3. 🛠️ [Déploiment Altaris](/docs/03-altaris-deployment/README.md)
     - [ ] Annuaire et services de base
     - [ ] Stratégies de groupe
 4. 🧬 [Intégrer les deux entreprises](docs/04-integration/README.md)
