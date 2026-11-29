@@ -47,31 +47,31 @@ Deux réseaux interconnectés par le routeur : Lille `172.20.10.0/24` (novalys.l
 >
 >  Les deux PC accèdent à Internet par le Wi-Fi via la box ; la liaison Ethernet est dédiée au labo et isolée du réseau de la box. Cette répartition sur deux PC permet de lancer toutes les machines virtuelles en même temps, et tout le trafic entre Lille et Paris transite par le routeur.
 
-## `> documents`
+## `> index`
 
-1. Construire et sécuriser Novalys
+1. [Construire et sécuriser Novalys](docs/01-novalys-securite/README.md)
     - [ ] Annuaire et services de base
     - [ ] Sécurité Active Directory
     - [ ] Stratégies de groupe
     - [ ] Gestion des administrateurs locaux
     - [ ] Accès temporaire d'un intervenant externe
-2. Services de fichiers Novalys
+2. [Services de fichiers Novalys](docs/02-services-fichiers/README.md)
     - [ ] Groupes et permissions NTFS
     - [ ] Partage, espace de noms et réplication
     - [ ] FSRM : quotas, filtrage, classification et archivage
     - [ ] Administration centralisée : WAC et IPAM
-3. Intégrer les deux entreprises
+3. [Intégrer les deux entreprises](docs/03-integration/README.md)
     - [ ] Relation d'approbation
     - [ ] Résolution DNS
     - [ ] GPO de restriction
     - [ ] Accès au dossier Commercial
     - [ ] Restriction d'accès
-4. Changement d'approche
+4. [Changement d'approche](docs/04-dac/README.md)
     - [ ] Dynamic Access Control
     - [ ] Configuration
 
 ## `> final_model`
-
+![maquette_VM](/Ressources/Images/maquette_VM.jpg)
 
 ---
 
