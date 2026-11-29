@@ -24,7 +24,7 @@ Le périmètre couvre l'annuaire et la sécurité Active Directory (FGPP, LAPS, 
 > Dans Active Directory, la forêt constitue la frontière de sécurité. Le modèle multi-forêts permet à chaque entreprise de conserver son annuaire, ses administrateurs et ses politiques. L'approbation unidirectionnelle applique le principe du moindre privilège : NOVALYS fait confiance aux comptes d'ALTARIS pour l'accès à ses ressources, mais ALTARIS ne reçoit aucun accès en retour.
 
 ## `> initial_model`
-![initial_model](/ressources/images/initial_model.png)
+![initial_model](/ressources/images_readme/initial_model.png)
 
 ## `> addressing_plan`
 
@@ -86,7 +86,7 @@ Deux réseaux interconnectés par le routeur : Lille `172.20.10.0/24` (novalys.l
     - [ ] Configuration
 
 ## `> final_model`
-![maquette_VM](/ressources/images/maquette_VM.jpg)
+![maquette_VM](/ressources/images_readme/maquette_VM.jpg)
 
 ---
 
